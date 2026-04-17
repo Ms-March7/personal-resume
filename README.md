@@ -65,9 +65,9 @@
 
 ## 🏆 Honors & Awards
 
-* **MCM/ICM (Mathematical Contest In Modeling):** Honorable Mention (International Level)
-* **The Chinese Mathematics Competitions:** Second Prize (National Level)
-* **Shenzhen Cup Mathematical Modeling Challenge:** Third Prize (National Level)
+* **MCM/ICM (Mathematical Contest In Modeling):** Honorable Mention
+* **The Chinese Mathematics Competitions:** Second Prize
+* **Shenzhen Cup Mathematical Modeling Challenge:** Third Prize
 * **Provincial Government Scholarship:**
     * 2022 (Provincial Level)
     * 2021 (Provincial Level)
