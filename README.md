@@ -17,6 +17,13 @@ Contact: [wbc23@mails.tsinghua.edu.cn](mailto:wbc23@mails.tsinghua.edu.cn)
 
 ---
 
+## Publications & Preprints
+
+- [Quantitative Homogenization Theory for Lamé-Stokes Coupled Systems](https://arxiv.org/abs/2606.05098) — single-author preprint.
+- [AI Mathematician as a Partner in Advancing Mathematical Discovery - A Case Study in Homogenization Theory](https://arxiv.org/abs/2510.26380) — co-first author; ICAIS 2025 Outstanding Paper.
+
+---
+
 ## Selected Work
 
 ### AI-Assisted Mathematical Discovery
@@ -37,6 +44,7 @@ Working on a private **AI-for-Trading research prototype** with live-market vali
 
 My earlier mathematical research focused on **PDEs and quantitative homogenization theory**, especially the Lamé-Stokes coupled system.
 
+- Paper: [arXiv:2606.05098](https://arxiv.org/abs/2606.05098)
 - Topics: two-scale expansions, mixed variational methods, convergence-rate estimates, and corrector regularity.
 - This work trained me in rigorous analysis, multiscale modeling, and proof-based problem solving.
 
