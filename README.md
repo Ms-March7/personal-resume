@@ -1,74 +1,80 @@
-# Wang Beichen (王北辰)
+# Beichen Wang (王北辰)
 
-📍 **Beijing, China** | 📧 wbc23@mails.tsinghua.edu.cn
+Ph.D. student in **Computational and Applied Mathematics** at **Qiuzhen College, Tsinghua University**.
 
-> **Master's Student in Pure Mathematics @ Tsinghua University**
-> 
-> Focused on Homogenization Theory, PDE, and AI for Science. Experienced in mathematical modeling and algorithmic implementation (Python/C++).
+I work at the intersection of **computational mathematics**, **Transformer-based large language models**, **quantitative research**, and **AI for Science**. My current interests include autoregressive modeling, LLM agents, event-driven market signals, and research workflow automation.
 
----
-
-## 🎓 Education
-
-### **Tsinghua University (清华大学)**
-**Master of Pure Mathematics** | *Sept 2023 – June 2026 (Expected)*
-* **College:** Qiuzhen College (求真书院)
-* **Department:** Yau Mathematical Science Center (丘成桐数学科学中心)
-
-### **Ningbo University (宁波大学)**
-**B.S. in Mathematics and Applied Mathematics** | *Sept 2019 – June 2023*
+Contact: [wbc23@mails.tsinghua.edu.cn](mailto:wbc23@mails.tsinghua.edu.cn)
 
 ---
 
-## 🔬 Scientific Research
+## Current Focus
 
-### **Paper & Publications**
-* **AI Mathematician as a Partner in Advancing Mathematical Discovery -- A Case Study in Homogenization Theory**
-    * 📄 [arXiv:2510.26380](https://arxiv.org/abs/2510.26380)
-
-### **Research Projects**
-* **Homogenization and Error Estimates for the Lamé-Stokes System**
-    * **Advisor:** Jing Wenjia
+- **Transformer-based and autoregressive models**: large language models, tool use, retrieval, and agentic workflows.
+- **LLM-assisted quantitative research**: event-driven signal extraction, structured information pipelines, time-series modeling, and risk-aware validation.
+- **Computational mathematics**: numerical methods, scientific computing, multiscale modeling, and mathematical analysis.
+- **AI for Science**: AI-assisted mathematical discovery and research automation for scientific problems.
 
 ---
 
-## 📚 Major Courses & Seminars
+## Selected Work
 
-### **Graduate Studies (Tsinghua)**
-* **Analysis:** Asymptotic Analysis, Harmonic Analysis, Partial Differential Equations II
-* **Applied Mathematics:** Numerical Analysis, Numerical Solutions of Differential Equations
-* **Mathematical Physics:** Analytical Mechanics, Electrodynamics, Statistical Mechanics
-* **Probability & Statistics:** Probability Theory II, Mathematical Statistics
+### AI-Assisted Mathematical Discovery
 
-#### 🧠 Seminars & Self-directed Learning
-* **Spectral Theory and Applications** (Prof. Bernard Helffer)
-* **Asymptotic Analysis of Hyperbolic Equations** (Prof. Jean-Philippe Nicolas)
-* **Periodic Homogenization of Elliptic Systems** (Ch1-Ch3, Prof. Zhongwei Shen)
-* **Introduction to Probability Theory** (Prof. Hao Wu)
+Co-first author of **AI Mathematician as a Partner in Advancing Mathematical Discovery**, an **ICAIS 2025 Outstanding Paper**.
 
-### **Undergraduate Studies**
-* **Foundational:** Mathematical Analysis, Advanced Algebra, Real/Complex Analysis
-* **Advanced:** Functional Analysis, Differential Geometry, Abstract Algebra
-* **Applied:** ODE/PDE, Discrete Mathematics, Operations Research
-* **Interdisciplinary:** Mathematical Modeling, Data Structures, General Physics
+- Paper: [arXiv:2510.26380](https://arxiv.org/abs/2510.26380)
+- Focus: LLM-assisted proof exploration, human-AI collaboration, and mathematical discovery workflows.
 
----
+### LLM-Based Quantitative Research
 
-## 💻 Programming & Skills
+Working on a private **AI-for-Trading research prototype** with live-market validation and investor-facing exploration.
 
-* **Languages:** Python, C/C++
-* **Modeling & Algorithms:**
-    * Experienced in developing Python-based computational models for mathematical modeling competitions (MCM Honorable Mention).
-    * Strong algorithmic implementation skills strengthened by coursework in Data Structures and Numerical Solutions for PDEs.
+- Focus: event-driven market signals, news-to-signal extraction, structured research workflows, and realistic validation.
+- Status: private prototype; implementation details and performance metrics are not publicly disclosed.
+
+### Computational Mathematics Background
+
+My earlier mathematical research focused on **PDEs and quantitative homogenization theory**, especially the Lamé-Stokes coupled system.
+
+- Topics: two-scale expansions, mixed variational methods, convergence-rate estimates, and corrector regularity.
+- This work trained me in rigorous analysis, multiscale modeling, and proof-based problem solving.
+
+### AI for Molecules and Materials
+
+I have also explored AI for Science problems related to molecular and material design, including OLED molecular design and MOF representation/generation.
 
 ---
 
-## 🏆 Honors & Awards
+## Education
 
-* **MCM/ICM (Mathematical Contest In Modeling):** Honorable Mention (International Level)
-* **The Chinese Mathematics Competitions:** Second Prize (National Level)
-* **Shenzhen Cup Mathematical Modeling Challenge:** Third Prize (National Level)
-* **Provincial Government Scholarship:**
-    * 2022 (Provincial Level)
-    * 2021 (Provincial Level)
-    * 2020 (Provincial Level)
+- **Ph.D. in Computational and Applied Mathematics**, Qiuzhen College, Tsinghua University, 2026.09-2029.06
+- **M.S. in Mathematics**, Qiuzhen College, Tsinghua University, 2023.09-2026.06
+- **B.S. in Mathematics and Applied Mathematics**, Ningbo University, 2019.09-2023.06
+
+---
+
+## Skills
+
+- **Programming**: Python, C/C++
+- **LLM systems**: Transformer-based models, autoregressive modeling, prompt workflows, tool use, retrieval, and structured extraction
+- **Quantitative research**: event-driven signals, market data workflows, time-series modeling, backtesting concepts, and risk-aware evaluation
+- **Mathematics**: numerical analysis, PDEs, multiscale modeling, probability, statistics, and scientific computing
+
+---
+
+## Honors
+
+- **ICAIS 2025 Outstanding Paper Award**
+- **Tsinghua Qiuzhen College Creative Paper Award**, 2025
+- **Tsinghua University Graduate with Merit**, 2026
+- **Chinese Mathematics Competitions, Final Round**, Second Prize, 2023
+- **Mathematical Contest in Modeling**, Honorable Mention
+- **Shenzhen Cup Mathematical Modeling Challenge**, Third Prize
+- **Zhejiang Provincial Government Scholarship**, 2020, 2021, 2022
+
+---
+
+## Open To
+
+Research internships and collaborations in **quantitative research**, **LLM systems**, **computational mathematics**, and **AI for Science**.
